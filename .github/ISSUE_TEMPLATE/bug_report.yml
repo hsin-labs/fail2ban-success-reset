@@ -1,0 +1,22 @@
+name: Bug report
+description: Report a reproducible problem using synthetic, redacted data.
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Do not attach authentication logs, SQLite databases, ban lists, tokens,
+        real IP addresses, usernames, private keys, or passwords. For security
+        vulnerabilities, follow SECURITY.md instead of posting details here.
+  - type: input
+    id: versions
+    attributes:
+      label: Distribution, Fail2Ban, and system Python versions
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction with synthetic data
+      description: Describe expected and actual behavior without production identifiers.
+    validations:
+      required: true

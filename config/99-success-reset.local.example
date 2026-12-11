@@ -1,0 +1,11 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# Example for an existing, enabled sshd jail. The installer renders an explicit
+# action list so that existing firewall and notification actions are preserved.
+[sshd]
+findtime = 30d
+maxretry = 10
+bantime = -1
+bantime.increment = false
+usedns = no
+action = %(known/action)s
+         success-reset.py[actname=success-reset]
